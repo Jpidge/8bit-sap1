@@ -13,7 +13,7 @@ flip-flops and gates, then verified with exhaustive simulator test batteries.
 
 ## The SAP-1 — [`sap1/`](sap1/)
 
-![The SAP-1, panel view](sap1/sap1-panel.png)
+![The SAP-1, panel view](sap1-pane1.png)
 
 *The finished machine in its instrument-panel layout: module value probes,
 bus and result readouts, flag LEDs, and the control unit's decoded outputs
