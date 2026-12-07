@@ -1,4 +1,4 @@
-# 8-Bit Digital Logic
+# 8-Bit SAP1 - Simple As Possible Computer
 
 Two complete machines, designed and built from logic gates in
 [Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution) 5.0.0
