@@ -1,7 +1,8 @@
 # 8-Bit Digital Logic
 
 Two complete machines, designed and built from logic gates in
-[Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution) 5.0.0 — every register, adder, and control line derived from
+[Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution) 5.0.0
+by **John T. Page** — every register, adder, and control line derived from
 flip-flops and gates, then verified with exhaustive simulator test batteries.
 
 | Project | What it is | Status |
@@ -12,6 +13,12 @@ flip-flops and gates, then verified with exhaustive simulator test batteries.
 ---
 
 ## The SAP-1 — [`sap1/`](sap1/)
+
+![The SAP-1, panel view](sap1/sap1-panel.png)
+
+*The finished machine in its instrument-panel layout: module value probes,
+bus and result readouts, flag LEDs, and the control unit's decoded outputs
+down the right side.*
 
 A stored-program computer in the spirit of Ben Eater's SAP-1, but designed
 from the flip-flop up rather than copied: the registers use a per-bit
