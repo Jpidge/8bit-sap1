@@ -1,8 +1,7 @@
 # 8-Bit SAP1 - Simple As Possible Computer
 
 Two complete machines, designed and built from logic gates in
-[Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution) 5.0.0
-every register, adder, and control line derived from
+[Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution) 5.0.0. Every register, adder, and control line derived from
 flip-flops and gates, then verified with exhaustive simulator test batteries.
 
 | Project | What it is | Status |
